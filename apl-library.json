@@ -1,0 +1,18 @@
+{
+  "name": "mne",
+  "version": "1.0.0",
+  "title": "مكتبة mne للغة APL",
+  "description": "تحليل إشارات الدماغ. كلمات عربية للغة APL تلف حزمة mne.",
+  "entry": "mne_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mne"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mne"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mne"
+}
